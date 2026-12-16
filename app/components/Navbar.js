@@ -9,9 +9,10 @@ export default function Navbar() {
       <div className="flex flex-wrap items-center gap-4 sm:gap-6">
         <a href="#home" className="text-sm sm:text-base font-medium text-slate-800 hover:text-indigo-600 transition">Home</a>
         <a href="#skills" className="text-sm sm:text-base font-medium text-slate-800 hover:text-indigo-600 transition">Skills</a>
-        <a href="#projects" className="text-sm sm:text-base font-medium text-slate-800 hover:text-indigo-600 transition">Projects</a>
         <a href="#experience" className="text-sm sm:text-base font-medium text-slate-800 hover:text-indigo-600 transition">Experience</a>
         <a href="#education" className="text-sm sm:text-base font-medium text-slate-800 hover:text-indigo-600 transition">Education</a>
+        <a href="#certifications" className="text-sm sm:text-base font-medium text-slate-800 hover:text-indigo-600 transition">Certifications</a>
+        <a href="#projects" className="text-sm sm:text-base font-medium text-slate-800 hover:text-indigo-600 transition">Projects</a>
         <a href="#contact" className="text-sm sm:text-base font-medium text-slate-800 hover:text-indigo-600 transition">Contact</a>
       </div>
 
