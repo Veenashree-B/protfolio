@@ -1,39 +1,47 @@
+import { FaGraduationCap } from "react-icons/fa";
+
+const education = [
+  {
+    degree: "B.E. CSE - Data Science",
+    institution: "SJB Institute of Technology",
+    score: "8.5 CGPA",
+    period: "12/2022 – 05/2026",
+    location: "Bengaluru",
+  },
+  {
+    degree: "Higher Secondary (XII)",
+    institution: "MES MPL Prof Sastry PU College",
+    score: "95.01%",
+    period: "05/2020 – 08/2021",
+    location: "Bengaluru",
+  },
+];
+
 export default function About() {
   return (
-    <section id="about" className="py-20 px-8 sm:px-12 bg-white text-black">
-      <h2 className="text-5xl text-center font-bold mb-10 text-black">Educational Qualification</h2>
+    <section id="education" className="py-20 px-8 sm:px-12 bg-white text-black max-w-6xl mx-auto">
+      <h2 className="text-4xl sm:text-5xl text-center font-bold mb-10 text-black">Education Qualifications</h2>
 
-      <div className="mx-auto w-full max-w-5xl rounded-3xl card-bg p-8 border border-slate-200">
-        <table className="w-full text-black text-center">
-          <thead>
-            <tr className="border-b">
-              <th className="py-2 px-4">Course</th>
-              <th className="py-2 px-4">Board/University</th>
-              <th className="py-2 px-4">Institution</th>
-              <th className="py-2 px-4">Percentage</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr className="border-b">
-              <td className="py-2 px-4">B.E. CSE - Data Science (2022-Current)</td>
-              <td className="py-2 px-4">VTU Board</td>
-              <td className="py-2 px-4">SJB Institute of Technology</td>
-              <td className="py-2 px-4">8.3 CGPA</td>
-            </tr>
-            <tr className="border-b">
-              <td className="py-2 px-4">Higher Secondary (XII) (2020-2021)</td>
-              <td className="py-2 px-4">Karnataka State PU Board</td>
-              <td className="py-2 px-4">MES MPL Prof Sastry PU College</td>
-              <td className="py-2 px-4">95.01%</td>
-            </tr>
-            <tr>
-              <td className="py-2 px-4">Secondary (X) (2018-2019)</td>
-              <td className="py-2 px-4">Karnataka Secondary Education Board</td>
-              <td className="py-2 px-4">Swami Vivekananda English High School</td>
-              <td className="py-2 px-4">92.64%</td>
-            </tr>
-          </tbody>
-        </table>
+      <div className="grid gap-6 md:grid-cols-2">
+        {education.map((edu) => (
+          <div key={edu.degree} className="rounded-3xl card-bg p-7 border border-slate-200 flex flex-col justify-between gap-4">
+            <div className="flex items-start gap-3">
+              <FaGraduationCap className="text-blue-600 text-2xl mt-1 shrink-0" />
+              <div>
+                <h3 className="text-xl font-bold text-slate-900">{edu.degree}</h3>
+                <p className="text-base font-medium text-slate-700">{edu.institution}</p>
+              </div>
+            </div>
+            <div className="flex flex-wrap items-center justify-between gap-2 pt-3 border-t border-slate-200/80 text-sm">
+              <span className="px-3 py-1 rounded-full bg-blue-50 border border-blue-200 font-semibold text-blue-700">
+                {edu.score}
+              </span>
+              <span className="text-slate-600 font-medium">
+                {edu.period} · {edu.location}
+              </span>
+            </div>
+          </div>
+        ))}
       </div>
     </section>
   );
